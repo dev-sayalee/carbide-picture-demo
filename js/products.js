@@ -1,15 +1,15 @@
 // ===== CLIENT DETAILS: edit these =====
 const SITE = {
   name: 'Top Carbide Tools',
-  whatsapp: '',  // REAL number needed: country code + number, digits only
+  whatsapp: '',  // DEMO: empty lets you pick any contact. Real one: country code + number, digits only
   // Dummy details: replace all four before launch
-  phone: 'Phone: +91 XXXXX XXXXX', email: 'Email: XXXX',
+  phone: 'Phone: +91 00000 00000', email: 'Email: demo@example.com',
   address: 'Address: XXXX', gst: 'XXXX',
-  // Button links. While one is empty, its button shows "to be added"
-  call: '',       // example: '+919999999999'
-  mail: '',       // example: 'name@company.com'
-  facebook: '',   // full page address, starting with https://
-  instagram: ''   // full page address, starting with https://
+  // DEMO button links: replace all four with real ones before launch
+  call: '+910000000000',
+  mail: 'demo@example.com',
+  facebook: 'https://www.facebook.com/',    // full page address
+  instagram: 'https://www.instagram.com/'   // full page address
 };
 // ===== SAMPLE CATALOGUE: replace with the client's real range =====
 // To use a real photo: save it in the images folder and add  photo:'images/NAME.jpg'  to the product.
