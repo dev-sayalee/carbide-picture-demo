@@ -12,16 +12,25 @@
 </head>
 <body>
 <div class="draft">Demo. Products are examples and contact details are placeholders.</div>
-<header><strong class="brand" data-name></strong></header>
+<header><strong class="brand" data-name></strong><div class="links" data-links="call whatsapp enquiry facebook instagram"></div></header>
 <main class="gal">
 <h1 class="sr">All products in pictures</h1>
 <div class="kinds" id="kinds"></div>
 <div class="wall" id="wall"></div>
 </main>
 <dialog class="view" id="view" aria-labelledby="v-name"></dialog>
-<footer><strong data-name></strong><span id="contact"></span></footer>
+<footer><div><strong data-name></strong><br><span id="contact"></span></div><div class="links" data-links="call whatsapp mail facebook instagram"></div></footer>
+<div class="dock links" data-links="call whatsapp enquiry" data-text></div>
+<dialog class="ask" id="ask" aria-labelledby="ask-t"><form id="ask-form" method="dialog">
+<div class="ask-top"><h2 id="ask-t">Enquiry</h2><button type="button" class="ask-x" id="ask-x" aria-label="Close">×</button></div>
+<label>Your name<input id="ask-name" autocomplete="name" required></label>
+<label>Mobile number<input id="ask-phone" type="tel" autocomplete="tel" inputmode="tel"></label>
+<label>What do you need?<textarea id="ask-text" rows="3" required></textarea></label>
+<button class="ask-send" id="ask-send">Send on WhatsApp</button></form></dialog>
+<div class="toast" id="toast" role="status"></div>
 <script src="js/products.js"></script>
 <script src="js/drawings.js"></script>
+<script src="js/contact.js"></script>
 <script src="js/gallery.js"></script>
 </body>
 </html>

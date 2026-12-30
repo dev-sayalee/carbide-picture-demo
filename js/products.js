@@ -4,7 +4,12 @@ const SITE = {
   whatsapp: '',  // REAL number needed: country code + number, digits only
   // Dummy details: replace all four before launch
   phone: 'Phone: +91 XXXXX XXXXX', email: 'Email: XXXX',
-  address: 'Address: XXXX', gst: 'XXXX'
+  address: 'Address: XXXX', gst: 'XXXX',
+  // Button links. While one is empty, its button shows "to be added"
+  call: '',       // example: '+919999999999'
+  mail: '',       // example: 'name@company.com'
+  facebook: '',   // full page address, starting with https://
+  instagram: ''   // full page address, starting with https://
 };
 // ===== SAMPLE CATALOGUE: replace with the client's real range =====
 // To use a real photo: save it in the images folder and add  photo:'images/NAME.jpg'  to the product.
